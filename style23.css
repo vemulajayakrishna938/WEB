@@ -1,0 +1,22 @@
+@media (min-width: 300px) {
+    body {
+        background-color: chartreuse;
+    }
+
+    h1 {
+        font-family: cursive;
+    }
+
+}
+
+@media (max-width: 500px) {
+    body {
+        background-color: blue;
+    }
+}
+
+@media (min-width: 300px) and (max-width: 500px) {
+    body {
+        background-color: yellow;
+    }
+}

@@ -1,0 +1,28 @@
+h1{
+    color: rgb(29, 236, 29);
+    background-color: #b61c1c;
+    spacing: 2px;
+    padding: 10px;
+    border: 2px solid  rgb(125, 125, 162);
+    letter-spacing: 1px;
+    letter-spacing: 1px;
+}
+h2{
+    color: blue;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border: 2px solid  rgb(125, 125, 162);
+    letter-spacing: 1px;
+}
+h3{
+    color:green;
+    background-color: yellow;
+    padding: 10px;
+    border: 2px solid  rgb(125, 125, 162);
+    letter-spacing: 1px;
+}
+p{
+    color: orange;
+    background-color: white;
+    padding: 10px;
+}

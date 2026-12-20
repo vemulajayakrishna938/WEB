@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box1{
+    position: relative;
+    height: 300px;
+    width: 300px;
+    background-color: red;
+}
+.inner-box{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+}

@@ -1,0 +1,40 @@
+div {
+    width: 40%;
+}
+
+/* .boxmodel1.png{
+float: right;
+}
+.boxmodel2.png{
+float: left;
+}*/
+
+img {
+    float: left;
+}
+
+.boxmodel1.png {
+    float: left;
+}
+
+.boxmodel2.png {
+    clear: both;
+    text-align: center;
+    background-color: chartreuse;
+}
+
+@media (max-width:400px) {
+    body {
+        background-color: rgb(240, 111, 12);
+    }
+
+    h1 {
+        font-family: fantasy;
+    }
+
+    div {
+        width: 100%;
+        display: inline-block;
+        margin: 20px;
+    }
+}

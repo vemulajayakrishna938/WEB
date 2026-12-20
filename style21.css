@@ -1,0 +1,30 @@
+.content-box {
+    background-color: #ad2929;
+    width: 1000px;
+    height: 750px;
+
+    padding: 100px;
+    box-sizing: border-box;
+
+    font-size: 100px;
+    line-height: 12px;
+
+    /* Rectangle shape */
+    border: 2px solid #ad2929;
+}
+
+.content-box {
+    background-color: #ad2929;
+
+    width: 400px;
+    height: 360px;
+
+    padding: px;
+
+    box-sizing: border-box;
+
+    font-size: 18px;
+    line-height: 25px;
+
+    border-radius: 0;
+}

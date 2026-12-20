@@ -1,0 +1,39 @@
+.container {
+    display: flex;
+    gap: 10px;
+    /*flex-direction: row-reverse;*/
+    border: 1px solid black;
+    justify-content: end;
+    justify-content: start;
+    height: 500px;
+    width: 250px;
+    align-items: end;
+    align-items: start;
+    flex-wrap: wrap flex-wrap;
+}
+
+
+
+.container>* {
+    border: 2px blue dashed;
+    flex-basis: 50px;
+}
+
+.div1 {
+    background-color: red;
+
+}
+
+.div2 {
+    background-color: blue;
+
+}
+
+.div3 {
+    background-color: green;
+}
+
+.div4 {
+    background-color: yellow;
+
+}

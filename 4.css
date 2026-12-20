@@ -1,0 +1,13 @@
+body{
+    background-image: url('Screenshot\ 2026-07-17\ 160254.png');
+
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    color:teal;
+}
+p{
+    color:darkgray;
+    background-color:black;
+}

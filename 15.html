@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAI University ID Card</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #eeeeee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* ID Card */
+        .id-card {
+            width: 380px;
+            height: 600px;
+            background-color: white;
+            border: 2px solid #d8d8d8;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+
+        /* Top Logo Section */
+        .logo-section {
+            text-align: center;
+            padding-top: 35px;
+        }
+
+        .logo-circle {
+            width: 70px;
+            height: 70px;
+            border: 8px dotted #315bb5;
+            border-radius: 50%;
+            margin: auto;
+            position: relative;
+        }
+
+        .logo-circle::after {
+            content: "";
+            position: absolute;
+            width: 38px;
+            height: 38px;
+            background-color: white;
+            border-radius: 50%;
+            top: 8px;
+            left: 8px;
+        }
+
+        .university-name {
+            color: #315bb5;
+            font-size: 42px;
+            font-weight: 500;
+            margin-top: -55px;
+            margin-left: 80px;
+            position: relative;
+        }
+
+        .university-subtitle {
+            font-size: 17px;
+            font-weight: bold;
+            color: #333;
+            margin-left: 82px;
+            margin-top: 3px;
+        }
+
+        /* Student Photo */
+        .photo {
+            width: 190px;
+            height: 220px;
+            margin: 35px auto 15px;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Student Name */
+        .student-name {
+            text-align: center;
+            color: #315bb5;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        /* Details */
+        .details {
+            width: 82%;
+            margin: auto;
+        }
+
+        .details-row {
+            display: flex;
+            margin-bottom: 14px;
+            font-size: 18px;
+        }
+
+        .label {
+            width: 180px;
+            color: #444;
+        }
+
+        .colon {
+            width: 25px;
+            text-align: center;
+        }
+
+        .value {
+            color: #555;
+        }
+
+        /* Bottom Section */
+        .bottom {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 85px;
+            background: linear-gradient(135deg,
+                    #173d91,
+                    #4774cf);
+            color: white;
+            text-align: center;
+            padding-top: 13px;
+        }
+
+        .school {
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 0.3px;
+        }
+
+        .ragging {
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .contact {
+            font-size: 10px;
+            margin-top: 5px;
+        }
+
+        /* Responsive */
+        @media (max-width: 450px) {
+            .id-card {
+                transform: scale(0.9);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="id-card">
+
+        <!-- University Logo -->
+        <div class="logo-section">
+            <div class="logo-circle"></div>
+
+            <div class="university-name">
+                SAI
+            </div>
+
+            <div class="university-subtitle">
+                UNIVERSITY
+            </div>
+        </div>
+
+        <!-- Student Photo -->
+        <img src="student.jpg" alt="Student Photo" class="photo">
+
+        <!-- Student Name -->
+        <div class="student-name">
+            Vemula Jayakrishna
+        </div>
+
+        <!-- Student Details -->
+        <div class="details">
+
+            <div class="details-row">
+                <div class="label">PRN</div>
+                <div class="colon">:</div>
+                <div class="value">250200235</div>
+            </div>
+
+            <div class="details-row">
+                <div class="label">Blood Group</div>
+                <div class="colon">:</div>
+                <div class="value">O+ve</div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Section -->
+        <div class="bottom">
+
+            <div class="school">
+                School of Computing and Data Science
+            </div>
+
+            <div class="ragging">
+                NO TO RAGGING
+            </div>
+
+            <div class="contact">
+                www.saiuniversity.edu.in
+                &nbsp;&nbsp; | &nbsp;&nbsp;
+                93400 34800
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

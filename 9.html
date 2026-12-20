@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #4b4ded;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #222;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #6ee7ff;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .home {
+            text-align: center;
+            background: white;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 20px;
+            border: 5px solid #4b4ded;
+        }
+
+        h2 {
+            color: #4b4ded;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        ul {
+            margin-left: 25px;
+            line-height: 2;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #4b4ded;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+        }
+
+        .links a {
+            display: inline-block;
+            margin: 10px;
+            color: #4b4ded;
+            font-weight: bold;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #4b4ded;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #333;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Personal Website</h1>
+        <p>Welcome to my portfolio!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#links">Links</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home / About Me -->
+    <section id="home" class="home">
+        <img src="" alt="" class="profile-img">
+
+        <h2>About Me</h2>
+
+        <div class="card">
+            <h3>Hello! VEMULA JAYA KRISHNA</h3>
+            <br>
+            <p>
+                I am a college student interested in technology,
+                web development and learning new skills.
+                I enjoy creating websites and exploring new ideas.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2> Education</h2>
+
+        <div class="card">
+            <h3>Undergraduate btech</h3>
+            <p><b>University:</b> SAI University </p>
+            <p><b>Year:</b> 2nd Year</p>
+            <p><b>Field:</b> Computer <Data></Data> Science </p>
+        </div>
+
+        <div class="card">
+            <h3>School Education</h3>
+            <p>Completed my school education with a strong interest in technology.</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2> My Skills</h2>
+
+        <div class="card skills">
+            <span class="skill">HTML</span>
+            <span class="skill">DSA</span>
+            <span class="skill">C Programming</span>
+            <span class="skill">Python</span>
+            <span class="skill">Communication</span>
+            <span class="skill">Problem Solving</span>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2> Projects / Achievements</h2>
+
+        <div class="card">
+            <h3>Personal Website</h3>
+            <p>
+                Created a personal portfolio website using HTML and CSS
+                as part of my mini project.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Academic Projects</h3>
+            <p>
+                Worked on programming and web technology related
+                academic projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+        <h2>Hobbies / Interests</h2>
+
+        <div class="card">
+            <ul>
+                <li>playing games as like (cricket)</li>
+                <li>Travelling </li>
+                <li>Listening to Music </li>
+                <li>Learning New Technologies 💻</li>
+                <li>Creating Videos </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Useful Links -->
+    <section id="links">
+        <h2> Useful Links</h2>
+
+        <div class="card links">
+            <a href="https://www.linkedin.com/in/vemula-jaya-krishna-b2524936a/" target="_blank">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/jayakrishnav-29-code" target="_blank">
+                GitHub
+            </a>
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <h2> Contact Me</h2>
+
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Message:</label>
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 VEMULA JAYA KRISHNA | My Personal Website</p>
+    </footer>
+
+</body>
+
+</html>

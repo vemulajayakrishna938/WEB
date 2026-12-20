@@ -1,0 +1,28 @@
+.container {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    border: 2px solid yellowgreen;
+}
+
+.red {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+
+}
+
+
+.blue {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+
+}
+
+.green {
+    background-color: green;
+    height: 100px;
+    width: 100px;
+
+}

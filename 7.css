@@ -1,0 +1,13 @@
+.ol{
+ 
+    list-style-type:lower-alpha;
+    list-style-type: decimal;
+}
+.drum{
+    height: 100px;
+    width: 100px;
+    
+    background-color: black;
+    border-radius: 50px;
+
+}

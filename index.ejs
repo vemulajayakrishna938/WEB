@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EJS Example</title>
+</head>
+<body>
+
+    <h1>Your name is <%= name %></h1>
+    <h2>Your age is <%= age %></h2>
+    <h3>Your college is <%= clg %></h3>
+    <h2>Subjects List</h2>
+    <ol>
+        <% for (let i = 0; i < array.length; i++) { %>
+
+            <li>
+                <%= array[i] %>
+            </li>
+
+        <% } %>
+    </ol>
+
+</body>
+</html> 
+</body>
+</html>
